@@ -44,7 +44,7 @@ class _LocationScreenState extends State<LocationScreen> {
         return;
       }
 
-      double temp = weatherData['main']['temp'];
+      double temp = (weatherData['main']['temp'] as num).toDouble();
       temperature = double.parse(temp.toStringAsFixed(1));
 
       var condition = weatherData['weather'][0]['id'];
