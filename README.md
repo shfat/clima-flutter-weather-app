@@ -1,4 +1,4 @@
-# 🌦️ Clima Flutter - Weather Application
+# Clima Flutter - Weather Application
 
 A modern weather application built with Flutter that provides real-time weather information based on the user's location or a searched city.
 
@@ -6,7 +6,7 @@ The app uses weather APIs to fetch live data and displays temperature, weather c
 
 ---
 
-## 📱 App Preview
+## App Preview
 
 ### Screenshots
 
@@ -31,20 +31,20 @@ The app uses weather APIs to fetch live data and displays temperature, weather c
 
 ---
 
-# ✨ Features
+# Features
 
-- 🌍 Get weather information based on current user location
-- 🔎 Search weather by city name
-- 🌡️ Display current temperature
-- ☁️ Dynamic weather icons based on weather conditions
-- 💬 Weather-based messages
-- ⚠️ Error handling for invalid city names
-- ⏳ Loading indicator during API requests
-- 📱 Responsive UI design
+- Get weather information based on current user location
+- Search weather by city name
+- Display current temperature
+- Dynamic weather icons based on weather conditions
+- Weather-based messages
+- Error handling for invalid city names
+- Loading indicator during API requests
+- Responsive UI design
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 - Flutter
 - Dart
@@ -57,7 +57,7 @@ The app uses weather APIs to fetch live data and displays temperature, weather c
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 lib/
@@ -76,7 +76,7 @@ lib/
 ```
 ---
 
-# 🚀 Installation & Setup
+# Installation & Setup
 
 ### 1. Clone the repository
 
@@ -121,7 +121,7 @@ with your own API key.
 
 ---
 
-# ▶️ Run the Application
+# Run the Application
 
 ```bash
 flutter run
